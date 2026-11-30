@@ -13,12 +13,9 @@ const About: React.FC = () => {
   ];
 
   const teamMembers = [
-    { name: 'Bhavya Kumar Sharma', role: 'Backend devloper', icon: '🌊' },
-    { name: 'Nishchal Kumar', role: 'Database Engineer', icon: '🤖' },
-    { name: 'A.V Naga Venu', role: 'AI/ML Engineer', icon: '📊' },
-    { name: 'Bhoomika', role: 'Front-end devloper', icon: '💻' },
-    { name: 'Dimple', role: 'UI/UX Designer', icon: '💻' },
-    { name: 'Mayank', role: 'Researcher', icon: '🌊' },
+    { name: 'Bhavya Kumar Sharma', role: 'UI/UX & Backend devloper', icon: '🌊' },
+    { name: 'Nishchal Kumar', role: 'AI/ML & Database Engineer', icon: '🤖' },
+    { name: 'Mayank Bansal', role: 'Researcher', icon: '🌊' },
   ];
 
   const features = [
@@ -47,7 +44,7 @@ const About: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 to-[#001f3f] text-white">
       <Sidebar />
-      
+
       <div className="ml-64 p-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -56,7 +53,7 @@ const About: React.FC = () => {
         >
           <h1 className="text-4xl font-bold mb-4">About Neel Drishti</h1>
           <p className="text-xl text-slate-300 max-w-4xl leading-relaxed">
-          Neel Drishti is an AI-powered platform that makes ocean data accessible to everyone — researchers, educators, and enthusiasts alike — enabling them to easily explore and understand our  marine systems using ARGO float data.
+            Neel Drishti is an AI-powered platform that makes ocean data accessible to everyone — researchers, educators, and enthusiasts alike — enabling them to easily explore and understand our  marine systems using ARGO float data.
           </p>
         </motion.div>
 
